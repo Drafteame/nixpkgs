@@ -1,3 +1,18 @@
+## v0.5.0 (2026-11-30)
+
+
+- feat: [DEV-903] add draft and modcheck release binaries (#10)
+- Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com>
+- ci: [DEV-894] update flake.lock weekly with update-flake-lock (#9)
+- * ci: [DEV-894] update flake.lock weekly with update-flake-lock
+- Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+- * ci: [DEV-894] drop the CI re-open note from the flake.lock PR body
+- The action's default body says CI only runs after re-opening the PR, which
+does not apply when the PR is opened with ACCESS_TOKEN.
+- Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+- ---------
+- Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com>
+
 ## v0.4.0 (2026-11-17)
 
 
