@@ -21,6 +21,7 @@ _:
         pnpm = import ./pnpm.nix { inherit pkgs node; };
         python = import ./python.nix { inherit pkgs; };
         staticcheck = import ./staticcheck.nix { inherit pkgs; };
+        terraform = import ./terraform.nix { inherit pkgs; };
       };
     };
 }

@@ -1,6 +1,6 @@
 # nixpkgs
 
-Custom Nix derivations for tools (`draft`, `modcheck`, `go`, `python`, `ejson`, `pkl`, `golang-migrate`, `goimports-reviser`, `mockery`, `golangci-lint`, `staticcheck`, `node`, `npm`, `pnpm`, ...) consumable from
+Custom Nix derivations for tools (`draft`, `modcheck`, `go`, `python`, `ejson`, `pkl`, `golang-migrate`, `goimports-reviser`, `mockery`, `golangci-lint`, `staticcheck`, `terraform`, `node`, `npm`, `pnpm`, ...) consumable from
 [flake-parts](https://flake.parts/), [devenv](https://devenv.sh/), and other Nix-based setups.
 
 Each derivation pins a single upstream version and ships prebuilt binaries from the official release
@@ -26,6 +26,7 @@ without committing build artifacts or trusting drift in upstream channels.
 | `pnpm`       | 12.15.0  | [pnpm/pnpm](https://github.com/pnpm/pnpm)                                    |
 | `python`     | 3.14.9   | [astral-sh/python-build-standalone](https://github.com/astral-sh/python-build-standalone) |
 | `staticcheck` | 2026.2.2 | [dominikh/go-tools](https://github.com/dominikh/go-tools) |
+| `terraform`  | 1.15.3   | [releases.hashicorp.com/terraform](https://releases.hashicorp.com/terraform) |
 
 ## Consuming from another flake
 
@@ -170,6 +171,7 @@ The tests cover, per package:
 | `pkl`        | `pkl --version` matches pin; `pkl eval` renders a minimal module                    |
 | `pnpm`       | version matches pin; global bin dir is `$HOME/.pnpm-global/bin` and overridable; `pnpm add -g` lands there and runs; setup hook adds it to `PATH` |
 | `python`     | version matches pin; `sys.version_info` correct; stdlib round trip; runs a script   |
+| `terraform`  | version matches pin; `fmt -check` accepts a formatted file; `init` and `validate` accept a minimal configuration |
 
 When updating a derivation, also update the `expectedVersion` in the corresponding
 `nix/checks/<name>.nix` so the version assertion stays in sync with the pin.
