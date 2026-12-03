@@ -20,6 +20,7 @@ _:
         pnpm = import ./pnpm.nix { inherit pkgs self'; };
         python = import ./python.nix { inherit pkgs self'; };
         staticcheck = import ./staticcheck.nix { inherit pkgs self'; };
+        terraform = import ./terraform.nix { inherit pkgs self'; };
       };
     };
 }
