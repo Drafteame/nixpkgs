@@ -1,3 +1,8 @@
+## v0.6.0 (2026-12-03)
+
+
+- feat: [DEV-965] add the terraform release binary (#11)
+
 ## v0.5.0 (2026-11-30)
 
 
