@@ -26,7 +26,7 @@ without committing build artifacts or trusting drift in upstream channels.
 | `pnpm`       | 12.15.0  | [pnpm/pnpm](https://github.com/pnpm/pnpm)                                    |
 | `python`     | 3.14.9   | [astral-sh/python-build-standalone](https://github.com/astral-sh/python-build-standalone) |
 | `staticcheck` | 2026.2.2 | [dominikh/go-tools](https://github.com/dominikh/go-tools) |
-| `terraform`  | 1.15.3   | [releases.hashicorp.com/terraform](https://releases.hashicorp.com/terraform) |
+| `terraform`  | 1.15.9   | [releases.hashicorp.com/terraform](https://releases.hashicorp.com/terraform) |
 
 ## Consuming from another flake
 
