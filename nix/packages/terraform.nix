@@ -13,24 +13,24 @@
 #   nix hash convert --hash-algo sha256 --to sri <hex>
 # and bump expectedVersion in nix/checks/terraform.nix.
 let
-  version = "1.15.9";
+  version = "1.17.3";
 
   sources = {
     "aarch64-darwin" = {
       suffix = "darwin_arm64";
-      hash = "sha256-BbJ1hqXX2EEFaQ7MzH7bv0i8PW1Xd0XLYfFjupkK308=";
+      hash = "sha256-HsgYaU9JBaAW802vEx6m6KBY0cj7Ax7KO2OhnR8i0YQ=";
     };
     "x86_64-darwin" = {
       suffix = "darwin_amd64";
-      hash = "sha256-PpfEmfrIB0rfo3YDAGYqAVjy/TJRRJZd0AKN7sQIbGs=";
+      hash = "sha256-9dxBX/k2iwhW88l8kBkb9HFfn5z8vW6cmSZRXNH58sQ=";
     };
     "aarch64-linux" = {
       suffix = "linux_arm64";
-      hash = "sha256-CvpsKfYcpeonDpUOQ+UOzyQYtZhQe/WA6K524eZpmxk=";
+      hash = "sha256-93bHm/2KucLd7zaiosJ7i0T5zQq1b35s4eOeWISphds=";
     };
     "x86_64-linux" = {
       suffix = "linux_amd64";
-      hash = "sha256-du3Qsi0vJ9PS4JfNeTIJZG9xnPYPAv869iawc2ETfaE=";
+      hash = "sha256-wCDaPiuearFIQRkDS/5CM6orFmn8EOJFXt3tAgzNBRA=";
     };
   };
 
