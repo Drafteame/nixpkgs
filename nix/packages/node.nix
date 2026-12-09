@@ -2,26 +2,26 @@
 
 let
   inherit (pkgs) lib;
-  version = "24.22.2";
+  version = "24.23.0";
 
   # sha256 hashes come from https://nodejs.org/dist/v${version}/SHASUMS256.txt
   # (hex is accepted by fetchurl as-is).
   platforms = {
     "aarch64-darwin" = {
       suffix = "darwin-arm64";
-      sha256 = "aa9549349e47dffaa42dcf95d6e06ade8c4bdafc980979883b88767670df385a";
+      sha256 = "fceeebf57c1f4f18aa6aa92114e60e3a55fa8a31210fffac52a2886b24a957c6";
     };
     "x86_64-darwin" = {
       suffix = "darwin-x64";
-      sha256 = "d5e336d588c45be0c37dbd52cc29895593009ca4997a77a1fd02815131ed0e52";
+      sha256 = "fea7684ed898b204119a840a8283e7062eb61c5a185c1965996d2ebfc36ef666";
     };
     "aarch64-linux" = {
       suffix = "linux-arm64";
-      sha256 = "95c264150aceb7f3437a29fd6984924f5f8d1511ea3cbd6c508b83f6c555dae2";
+      sha256 = "bf65da170e4379961830989f2ae8e56cc537797ff836568da955ea66a267a7fd";
     };
     "x86_64-linux" = {
       suffix = "linux-x64";
-      sha256 = "361718c444e49af2ca5a110c83ba6a8901143f23ab285ebbef0341f391f482a9";
+      sha256 = "87245483164e626bcc267117435d5642609c53df37a26cc51d9545cc9956b49a";
     };
   };
 
