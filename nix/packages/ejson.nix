@@ -1,24 +1,24 @@
 { pkgs }:
 
 let
-  version = "1.6.0";
+  version = "1.7.0";
 
   sources = {
     "aarch64-darwin" = {
       url = "https://github.com/Shopify/ejson/releases/download/v${version}/ejson_${version}_darwin_arm64.tar.gz";
-      sha256 = "0rql809dn8a24z1bqdvg0ggalxhr42qjpiap8dpy9s19qzdwjhyd";
+      sha256 = "157g5nkcp5ljjnr7bjynvlykxbcgvh5rh7gzkyqg8r5zd7r63f08";
     };
     "x86_64-darwin" = {
       url = "https://github.com/Shopify/ejson/releases/download/v${version}/ejson_${version}_darwin_amd64.tar.gz";
-      sha256 = "052g7csnbqy0x97g8374cin9g4qd52pn2db6y7y2f2k1d46czfa9";
+      sha256 = "00xz572x215cxag8hi1kz37d9ch2qm7fqnbvk392klfkmh2qi5h5";
     };
     "aarch64-linux" = {
       url = "https://github.com/Shopify/ejson/releases/download/v${version}/ejson_${version}_linux_arm64.tar.gz";
-      sha256 = "0sxhs3a645bkwjvjvb1yrir6icm2w3w3yyznyaij5kdnjqnfg0sz";
+      sha256 = "0fc1ff5gnps1ayz43mr9lnhkb25nlcjm9n7f4m2l2fmfqy00v4n7";
     };
     "x86_64-linux" = {
       url = "https://github.com/Shopify/ejson/releases/download/v${version}/ejson_${version}_linux_amd64.tar.gz";
-      sha256 = "08zhpkpd1wk2p7bz0dfh7r7m1wshaxhml8389bb2djsvq3h1fk9m";
+      sha256 = "15gnwqgncwsl8x9dgy1npi0i0sk2m1qd87l7wrdk9xg21q99kbbh";
     };
   };
 
