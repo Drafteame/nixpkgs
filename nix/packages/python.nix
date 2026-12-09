@@ -2,25 +2,25 @@
 
 let
   inherit (pkgs) lib;
-  version = "3.14.9";
-  release = "20261021";
+  version = "3.14.10";
+  release = "20261201";
 
   sources = {
     "aarch64-darwin" = {
       url = "https://github.com/astral-sh/python-build-standalone/releases/download/${release}/cpython-${version}+${release}-aarch64-apple-darwin-install_only.tar.gz";
-      sha256 = "0sp3amvm17rwjlx75ga4dmd5gc8rqfqmbcnmnh1kv9d889k6jv92";
+      sha256 = "0dq9jn51li2yskrc73gzj0ya7rk89vsx4vxcq4k4p428pvdvvr5d";
     };
     "x86_64-darwin" = {
       url = "https://github.com/astral-sh/python-build-standalone/releases/download/${release}/cpython-${version}+${release}-x86_64-apple-darwin-install_only.tar.gz";
-      sha256 = "18l70kzy8j57yififr39a5dmav55103zs54265r7qzh0vlvg6330";
+      sha256 = "00xg8d2pvnf4n17gmih9axhvrk5bz4vzb6dj91xw8pr2ganjcid6";
     };
     "aarch64-linux" = {
       url = "https://github.com/astral-sh/python-build-standalone/releases/download/${release}/cpython-${version}+${release}-aarch64-unknown-linux-gnu-install_only.tar.gz";
-      sha256 = "0cp7k4ma3iimbjxwgr8sk7mq5qfph8i1kc3v409b0h3lfax9ay44";
+      sha256 = "1v781lc6hqpfkx8sj43pirzimz20k45g5gx8wb1dmvnll7zs44zl";
     };
     "x86_64-linux" = {
       url = "https://github.com/astral-sh/python-build-standalone/releases/download/${release}/cpython-${version}+${release}-x86_64-unknown-linux-gnu-install_only.tar.gz";
-      sha256 = "1pxba62bqgm09pxb3gz6j71lf8n7a3jpn0aq2vs3iws71jjcb96z";
+      sha256 = "0g7qk8r6br2nrd9vy0avbs42802s8vplshjwy5sjr4l3ckilv9xb";
     };
   };
 
