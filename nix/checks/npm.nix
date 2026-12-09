@@ -3,7 +3,7 @@
 let
   node = self'.packages.node;
   npm = self'.packages.npm;
-  expectedVersion = "11.19.1";
+  expectedVersion = "11.21.3";
 in
 pkgs.runCommand "test-npm"
 {
