@@ -2,7 +2,7 @@
 
 let
   pkl = self'.packages.pkl;
-  expectedVersion = "0.32.2";
+  expectedVersion = "0.33.1";
 in
 pkgs.runCommand "test-pkl"
 {
