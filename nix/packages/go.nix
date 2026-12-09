@@ -2,7 +2,7 @@
 
 let
   inherit (pkgs) lib;
-  version = "1.27.3";
+  version = "1.27.5";
 
   # Platform-specific SRI hashes for the official prebuilt tarball from
   # https://go.dev/dl/. To refresh, run:
@@ -11,19 +11,19 @@ let
   platforms = {
     "aarch64-darwin" = {
       suffix = "darwin-arm64";
-      hash = "sha256-3TkIzyCVnXmMHgbr5bciE/BQXOATc7QM4xEJdabNmcI=";
+      hash = "sha256-/D5CrSUzFso4C4x5ZQ5ZSaIHADUkC8uhQCBADu8Z0rA=";
     };
     "x86_64-darwin" = {
       suffix = "darwin-amd64";
-      hash = "sha256-tvjpMeSrSX/N5tqK5EmaWPnSWOVcioCCSlFurllQp1A=";
+      hash = "sha256-gwz8eqnKyVfwOQgTG+4qDg5dWyLxWW4rXc3YdA4e5Zc=";
     };
     "aarch64-linux" = {
       suffix = "linux-arm64";
-      hash = "sha256-oG6ZMJ28vcoajM0igsPuFG5VkwiG4mtPEZMmlYcWX0k=";
+      hash = "sha256-Zkbw/KQfiAkK7z67/CuTqAszwynxb4oUAwKAnuoOu9s=";
     };
     "x86_64-linux" = {
       suffix = "linux-amd64";
-      hash = "sha256-Ze+8gP3B+izSYxytW0gXd6aOhyXzTon1D8ascU43m0A=";
+      hash = "sha256-F0so6u2rBO+YvxTuctJBItFPZvzeYYx2Aoth2fiP/5E=";
     };
   };
 
