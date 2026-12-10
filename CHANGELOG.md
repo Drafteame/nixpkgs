@@ -1,3 +1,40 @@
+## v0.6.2 (2026-12-10)
+
+
+- deps: upgrade nix packages to latest releases (#14)
+- * deps(ejson): bump ejson to 1.7.0
+- Update the pinned release and refresh the four platform hashes.
+- Co-Authored-By: Claude Haiku 5.5 <noreply@anthropic.com>
+- * deps(go): bump go to 1.27.5
+- Update the pinned Go release, refresh the four platform hashes and the expectedVersion check.
+- Co-Authored-By: Claude Haiku 5.5 <noreply@anthropic.com>
+- * deps(mockery): bump mockery to 3.9.2
+- Update the pinned mockery release, refresh the four platform hashes and the expectedVersion check.
+- Co-Authored-By: Claude Haiku 5.5 <noreply@anthropic.com>
+- * deps(node): bump node to 24.23.0
+- Update the pinned Node 24 LTS release, refresh the four platform hashes and the expectedVersion check.
+- Co-Authored-By: Claude Haiku 5.5 <noreply@anthropic.com>
+- * deps(npm): bump npm to 11.21.3
+- Track the npm version bundled in Node 24.23.0 and update the expectedVersion check.
+- Co-Authored-By: Claude Haiku 5.5 <noreply@anthropic.com>
+- * deps(pkl): bump pkl to 0.33.1 and drop x86_64-darwin
+- pkl 0.33.0 stopped shipping the macos-amd64 binary, so the x86_64-darwin entry is removed. Intel Macs no longer get pkl from this flake. Refresh the remaining three platform hashes and the expectedVersion check.
+- Co-Authored-By: Claude Haiku 5.5 <noreply@anthropic.com>
+- * deps(pnpm): bump pnpm to 12.26.0
+- Update the pinned pnpm release, refresh the four platform hashes and the expectedVersion check.
+- Co-Authored-By: Claude Haiku 5.5 <noreply@anthropic.com>
+- * deps(python): bump python to 3.14.10
+- Update the pinned python-build-standalone release (20261201), refresh the four platform hashes and the expectedVersion check.
+- Co-Authored-By: Claude Haiku 5.5 <noreply@anthropic.com>
+- * deps(terraform): bump terraform to 1.17.3
+- Update the pinned Terraform release, refresh the four platform hashes and the expectedVersion check.
+- Co-Authored-By: Claude Haiku 5.5 <noreply@anthropic.com>
+- * docs: update package versions in README
+- Refresh the version column of the available packages table to match the pins.
+- Co-Authored-By: Claude Haiku 5.5 <noreply@anthropic.com>
+- ---------
+- Co-authored-by: Claude Haiku 5.5 <noreply@anthropic.com>
+
 ## v0.6.1 (2026-12-04)
 
 
