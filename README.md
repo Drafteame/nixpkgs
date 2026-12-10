@@ -13,20 +13,20 @@ without committing build artifacts or trusting drift in upstream channels.
 | Package      | Version  | Source                                                                       |
 | ------------ | -------- | ---------------------------------------------------------------------------- |
 | `draft`      | 1.28.0   | [Drafteame/draft](https://github.com/Drafteame/draft)                            |
-| `ejson`      | 1.6.0    | [Shopify/ejson](https://github.com/Shopify/ejson)                            |
-| `go`         | 1.27.3   | [go.dev/dl](https://go.dev/dl)                                               |
+| `ejson`      | 1.7.0    | [Shopify/ejson](https://github.com/Shopify/ejson)                            |
+| `go`         | 1.27.5   | [go.dev/dl](https://go.dev/dl)                                               |
 | `go-migrate` | 4.20.1   | [golang-migrate/migrate](https://github.com/golang-migrate/migrate)          |
 | `goimports-reviser` | 3.13.2 | [incu6us/goimports-reviser](https://github.com/incu6us/goimports-reviser) |
 | `golangci-lint` | 2.15.0 | [golangci/golangci-lint](https://github.com/golangci/golangci-lint) |
-| `mockery`    | 3.8.1    | [vektra/mockery](https://github.com/vektra/mockery)                          |
+| `mockery`    | 3.9.2    | [vektra/mockery](https://github.com/vektra/mockery)                          |
 | `modcheck`   | 0.2.1    | [Drafteame/modcheck](https://github.com/Drafteame/modcheck)                      |
-| `node`       | 24.22.2  | [nodejs.org/dist](https://nodejs.org/dist)                                   |
-| `npm`        | 11.19.1  | [npm/cli](https://github.com/npm/cli) (the copy bundled in the pinned Node release) |
-| `pkl`        | 0.32.2   | [apple/pkl](https://github.com/apple/pkl)                                    |
-| `pnpm`       | 12.15.0  | [pnpm/pnpm](https://github.com/pnpm/pnpm)                                    |
-| `python`     | 3.14.9   | [astral-sh/python-build-standalone](https://github.com/astral-sh/python-build-standalone) |
+| `node`       | 24.23.0  | [nodejs.org/dist](https://nodejs.org/dist)                                   |
+| `npm`        | 11.21.3  | [npm/cli](https://github.com/npm/cli) (the copy bundled in the pinned Node release) |
+| `pkl`        | 0.33.1   | [apple/pkl](https://github.com/apple/pkl)                                    |
+| `pnpm`       | 12.26.0  | [pnpm/pnpm](https://github.com/pnpm/pnpm)                                    |
+| `python`     | 3.14.10  | [astral-sh/python-build-standalone](https://github.com/astral-sh/python-build-standalone) |
 | `staticcheck` | 2026.2.2 | [dominikh/go-tools](https://github.com/dominikh/go-tools) |
-| `terraform`  | 1.15.9   | [releases.hashicorp.com/terraform](https://releases.hashicorp.com/terraform) |
+| `terraform`  | 1.17.3   | [releases.hashicorp.com/terraform](https://releases.hashicorp.com/terraform) |
 
 ## Consuming from another flake
 

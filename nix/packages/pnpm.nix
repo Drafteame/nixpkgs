@@ -2,7 +2,7 @@
 
 let
   inherit (pkgs) lib;
-  version = "12.15.0";
+  version = "12.26.0";
 
   # sha256 hashes come from the GitHub release asset digests:
   #   gh api repos/pnpm/pnpm/releases/tags/v${version} --jq '.assets[] | .name + " " + .digest'
@@ -10,19 +10,19 @@ let
   platforms = {
     "aarch64-darwin" = {
       suffix = "darwin-arm64";
-      sha256 = "6a41a2877773e97f19832067187cc6fc82e186d8a2cf91fec4b4c1a5fbd6ef27";
+      sha256 = "3b71a8a0cf3f1bdb8d65c2d06bf54575201ee4a62b7ec568e874af5c31022760";
     };
     "x86_64-darwin" = {
       suffix = "darwin-x64";
-      sha256 = "2d7b336884574aee8a765bee48591212e9caf4fcf985fb3279588c1fb73fb47f";
+      sha256 = "8d224eb669a321628a167a4dc0dcacbf25d3aea446b67683f8340aa7858e8805";
     };
     "aarch64-linux" = {
       suffix = "linux-arm64";
-      sha256 = "d7ce93a2c7d847d3a34bd3f559b60c14f578b1320c17cc352a2c5c5fdf956117";
+      sha256 = "321767eb7939c3d09577fed77d1c0c1b0802b690000f301382ea0b9297e01c2e";
     };
     "x86_64-linux" = {
       suffix = "linux-x64";
-      sha256 = "55b5ed0092bd11176c1669598e231ae52e7cedac59de6efd0d415730f37d0598";
+      sha256 = "1b27412c9d86763b5722a6e563c34f894e9ddcfa8f613d8778a476633b4e4402";
     };
   };
 

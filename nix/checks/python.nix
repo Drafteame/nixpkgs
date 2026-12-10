@@ -2,7 +2,7 @@
 
 let
   python = self'.packages.python;
-  expectedVersion = "3.14.9";
+  expectedVersion = "3.14.10";
 in
 pkgs.runCommand "test-python"
 {

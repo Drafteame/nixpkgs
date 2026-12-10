@@ -4,7 +4,7 @@ let
   inherit (pkgs) lib;
 
   # npm bundled in the pinned node release (see node.nix); bump together.
-  version = "11.19.1";
+  version = "11.21.3";
 
   # Setup hooks run while the environment is built (HOME=/homeless-shelter) and
   # `nix develop` restores the real HOME afterwards, so the PATH update is also

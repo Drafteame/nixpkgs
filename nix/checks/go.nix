@@ -2,7 +2,7 @@
 
 let
   go = self'.packages.go;
-  expectedVersion = "1.27.3";
+  expectedVersion = "1.27.5";
 in
 pkgs.runCommand "test-go"
 {

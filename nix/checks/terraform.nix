@@ -2,7 +2,7 @@
 
 let
   terraform = self'.packages.terraform;
-  expectedVersion = "1.15.9";
+  expectedVersion = "1.17.3";
 in
 pkgs.runCommand "test-terraform"
 {

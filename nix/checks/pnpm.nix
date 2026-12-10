@@ -3,7 +3,7 @@
 let
   node = self'.packages.node;
   pnpm = self'.packages.pnpm;
-  expectedVersion = "12.15.0";
+  expectedVersion = "12.26.0";
 in
 pkgs.runCommand "test-pnpm"
 {

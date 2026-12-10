@@ -1,24 +1,22 @@
 { pkgs }:
 
 let
-  version = "0.32.2";
+  version = "0.33.1";
 
   sources = {
     "aarch64-darwin" = {
       url = "https://github.com/apple/pkl/releases/download/${version}/pkl-macos-aarch64";
-      sha256 = "1scqpv7l18m031m96g0y57j7r4ara5lv79ckcfixz4qcngq54sa6";
+      sha256 = "1dqnpahghllgmbmzy1l97a7fxpy6208f3gbf9fyp2msaabvdv4vg";
     };
-    "x86_64-darwin" = {
-      url = "https://github.com/apple/pkl/releases/download/${version}/pkl-macos-amd64";
-      sha256 = "1vkyf62fh8bjqnz201xnh4p877vz8j6ll2vlj8r3y391fm592k1w";
-    };
+    # x86_64-darwin is intentionally omitted: upstream stopped shipping the
+    # macos-amd64 binary in 0.33.0 (https://github.com/apple/pkl).
     "aarch64-linux" = {
       url = "https://github.com/apple/pkl/releases/download/${version}/pkl-linux-aarch64";
-      sha256 = "1qrajs6vxgngrhbq71jyd9fpnf4qby5rjq2jldbh5p2dgphl81z6";
+      sha256 = "1y9nak6v5vdh4kabiq3cwghrbprkk0hz397hw4r78gdivab20xaa";
     };
     "x86_64-linux" = {
       url = "https://github.com/apple/pkl/releases/download/${version}/pkl-linux-amd64";
-      sha256 = "1vrxs3sjsyj5ym5qj1xpbyiywxc85sms8viln9zxgbbr9i47ak47";
+      sha256 = "0i3wq5nxqckbnmrfgx2alzsysxsznagkrl4mw84rs4ri9yxskg5c";
     };
   };
 

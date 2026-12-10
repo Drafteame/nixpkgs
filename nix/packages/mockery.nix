@@ -1,24 +1,24 @@
 { pkgs }:
 
 let
-  version = "3.8.1";
+  version = "3.9.2";
 
   sources = {
     "aarch64-darwin" = {
       url = "https://github.com/vektra/mockery/releases/download/v${version}/mockery_${version}_Darwin_arm64.tar.gz";
-      sha256 = "0d2h5lxdasrf6yqxf41fihkr9gvlz5b71hx0gnrhcf94hi27jfih";
+      sha256 = "02xcpm34hipbwimb7pzg3kjnhjayl2b0k5zmmjl0fylinphaz4cq";
     };
     "x86_64-darwin" = {
       url = "https://github.com/vektra/mockery/releases/download/v${version}/mockery_${version}_Darwin_x86_64.tar.gz";
-      sha256 = "0vya6balkglapq9n8lwnm09h46ip04mh9kjd625jcip98h9k70k8";
+      sha256 = "1b5lsqpgcamvzcdvp4yfzn183c3hkad2v426li2yxgg5bwpiqf5s";
     };
     "aarch64-linux" = {
       url = "https://github.com/vektra/mockery/releases/download/v${version}/mockery_${version}_Linux_arm64.tar.gz";
-      sha256 = "0lpljqv9a4aqinahhxfxlnrrl47f7192dnk5mp9qv1p9lvrq3x6i";
+      sha256 = "07zdiwpacr2lm7s48hpw0zsr5aizhjnkx2i94g2g3pls1idxr4hz";
     };
     "x86_64-linux" = {
       url = "https://github.com/vektra/mockery/releases/download/v${version}/mockery_${version}_Linux_x86_64.tar.gz";
-      sha256 = "0ap759nyh971s82c8j9vffdpxwmvz352fpsr3j5kkmldnlw7sg4m";
+      sha256 = "1v45hzk7inai153fmf5mcb8cwg3vk26sjq0c7xld3vbirkakkcyd";
     };
   };
 

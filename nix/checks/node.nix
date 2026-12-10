@@ -2,7 +2,7 @@
 
 let
   node = self'.packages.node;
-  expectedVersion = "24.22.2";
+  expectedVersion = "24.23.0";
 in
 pkgs.runCommand "test-node"
 {

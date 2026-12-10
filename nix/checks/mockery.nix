@@ -3,7 +3,7 @@
 let
   mockery = self'.packages.mockery;
   go = self'.packages.go;
-  expectedVersion = "3.8.1";
+  expectedVersion = "3.9.2";
 in
 pkgs.runCommand "test-mockery"
 {
