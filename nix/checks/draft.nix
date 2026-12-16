@@ -2,7 +2,7 @@
 
 let
   draft = self'.packages.draft;
-  expectedVersion = "1.28.0";
+  expectedVersion = "1.33.0";
 in
 pkgs.runCommand "test-draft"
 {

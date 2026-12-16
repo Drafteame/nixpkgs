@@ -11,24 +11,24 @@
 #   nix hash convert --hash-algo sha256 --to sri <hex>
 # and bump expectedVersion in nix/checks/draft.nix.
 let
-  version = "1.28.0";
+  version = "1.33.0";
 
   sources = {
     "aarch64-darwin" = {
       suffix = "darwin_arm64";
-      hash = "sha256-zZyPfJtgSf2QN9A0My2l0yLwi6VULxs0yYyesxjMTfg=";
+      hash = "sha256-zmLM6HPVxTlj8qaqful9Efqb+lVuHLMPIuC9uXO9AcE=";
     };
     "x86_64-darwin" = {
       suffix = "darwin_amd64";
-      hash = "sha256-HkZCBav9bY52vThUMJAjx19ocuriBQL6BVed6NuR4OM=";
+      hash = "sha256-tDeO7kUKXiiV2BKU577hsbDYG6y3kf3zGsph8WzXAQ4=";
     };
     "aarch64-linux" = {
       suffix = "linux_arm64";
-      hash = "sha256-V0+XekcqIsMrZVZgbx5871wRJpz6QeXBe4AFnECJJZY=";
+      hash = "sha256-h4ZviSj9Ct2w1E9gsNHQgFv88c3jFvEsXEhYqDJ0hoc=";
     };
     "x86_64-linux" = {
       suffix = "linux_amd64";
-      hash = "sha256-FdWJA7WPjiO4Xw42ixhxcx2QOC/9DQxlOxYtQ0fuQmY=";
+      hash = "sha256-wTftCNEZ56SK90DCV5Tgmh3NbcOGCpsBDjuyQFLFj/0=";
     };
   };
 
