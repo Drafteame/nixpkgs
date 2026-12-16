@@ -8,6 +8,7 @@ _:
     {
       packages = {
         draft = import ./draft.nix { inherit pkgs; };
+        draft-deploy = import ./draft-deploy.nix { inherit pkgs; };
         ejson = import ./ejson.nix { inherit pkgs; };
         go = import ./go.nix { inherit pkgs; };
         go-migrate = import ./go-migrate.nix { inherit pkgs; };

@@ -7,6 +7,7 @@ _:
       # Runs via `nix flake check` or `nix build .#checks.<system>.<name>`.
       checks = {
         draft = import ./draft.nix { inherit pkgs self'; };
+        draft-deploy = import ./draft-deploy.nix { inherit pkgs self'; };
         ejson = import ./ejson.nix { inherit pkgs self'; };
         go = import ./go.nix { inherit pkgs self'; };
         go-migrate = import ./go-migrate.nix { inherit pkgs self'; };
