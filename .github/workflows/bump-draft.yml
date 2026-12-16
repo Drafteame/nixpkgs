@@ -1,7 +1,8 @@
 name: Bump draft
 
-# Keeps nix/packages/draft.nix on the latest release of Drafteame/draft. Opens
-# (or updates) one PR, "deps: bump draft to X.Y.Z". It never merges it.
+# Keeps nix/packages/draft.nix and nix/packages/draft-deploy.nix on the latest
+# release of Drafteame/draft and Drafteame/draft-deploy. Opens (or updates) one PR
+# per package, "deps: bump <name> to X.Y.Z". It never merges it.
 
 on:
   schedule:
@@ -23,9 +24,13 @@ concurrency:
 
 jobs:
   bump:
-    name: Bump draft
+    name: Bump ${{ matrix.package }}
     runs-on: blacksmith-2vcpu-ubuntu-2204
     timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        package: [draft, draft-deploy]
     steps:
       - uses: useblacksmith/checkout@v1
         with:
@@ -37,10 +42,10 @@ jobs:
       - name: Install Nix
         uses: DeterminateSystems/nix-installer-action@main
 
-      - name: Bump draft
+      - name: Bump ${{ matrix.package }}
         env:
           GH_TOKEN: ${{ secrets.ACCESS_TOKEN }}
           GIT_USER_NAME: ${{ secrets.GIT_NAME }}
           GIT_USER_EMAIL: ${{ secrets.GIT_EMAIL }}
           DRY_RUN: ${{ inputs.dry_run || 'false' }}
-        run: .github/scripts/bump-draft.sh
+        run: .github/scripts/bump-draft.sh "${{ matrix.package }}"
