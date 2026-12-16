@@ -124,7 +124,7 @@ body_file="$(mktemp)"
 cat >"$body_file" <<BODY
 ## Description
 
-Bumps the packaged \`$NAME\` CLI from ${current} to ${latest} (\`nix/packages/draft.nix\`: version and the four tarball hashes from \`checksums.txt\` of https://github.com/${REPO}/releases/tag/${tag}; \`nix/checks/draft.nix\`: \`expectedVersion\`).
+Bumps the packaged \`$NAME\` CLI from ${current} to ${latest} (\`$PKG\`: version and the four tarball hashes from \`checksums.txt\` of https://github.com/${REPO}/releases/tag/${tag}; \`$CHECK\`: \`expectedVersion\`).
 
 ## Task Context
 
