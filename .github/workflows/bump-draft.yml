@@ -1,0 +1,51 @@
+name: Bump draft
+
+# Keeps nix/packages/draft.nix and nix/packages/draft-deploy.nix on the latest
+# release of Drafteame/draft and Drafteame/draft-deploy. Opens (or updates) one PR
+# per package, "deps: bump <name> to X.Y.Z". It never merges it.
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Update and build in the runner only: no commit, no push, no PR'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
+jobs:
+  bump:
+    name: Bump ${{ matrix.package }}
+    runs-on: blacksmith-2vcpu-ubuntu-2204
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        package: [draft, draft-deploy]
+    steps:
+      - uses: useblacksmith/checkout@v1
+        with:
+          fetch-depth: 0
+          # ACCESS_TOKEN pushes the branch and opens the PR so its CI runs (a
+          # GITHUB_TOKEN PR does not trigger workflows), as in flake-lock-update.
+          token: ${{ secrets.ACCESS_TOKEN }}
+
+      - name: Install Nix
+        uses: DeterminateSystems/nix-installer-action@main
+
+      - name: Bump ${{ matrix.package }}
+        env:
+          GH_TOKEN: ${{ secrets.ACCESS_TOKEN }}
+          GIT_USER_NAME: ${{ secrets.GIT_NAME }}
+          GIT_USER_EMAIL: ${{ secrets.GIT_EMAIL }}
+          DRY_RUN: ${{ inputs.dry_run || 'false' }}
+        run: .github/scripts/bump-draft.sh "${{ matrix.package }}"
