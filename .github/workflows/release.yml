@@ -42,7 +42,7 @@ jobs:
         uses: useblacksmith/checkout@v1
         with:
           repository: Drafteame/backend-ci
-          ref: v0.8.0
+          ref: v0.49.0
           token: ${{ secrets.ACCESS_TOKEN }}
           path: .backend-ci
 
