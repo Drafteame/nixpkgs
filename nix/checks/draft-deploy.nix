@@ -2,7 +2,7 @@
 
 let
   draft-deploy = self'.packages.draft-deploy;
-  expectedVersion = "0.18.0";
+  expectedVersion = "0.22.3";
 in
 pkgs.runCommand "test-draft-deploy"
 {
